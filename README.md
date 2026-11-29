@@ -1,4 +1,4 @@
-<h1 align="center">Terminal Pigeon</h1>
+<h1 align="center">🕊️ Terminal Pigeon</h1>
 
 <p align="center">
   An animated ASCII/ANSI pigeon that lives in your terminal.
@@ -12,7 +12,7 @@ A pigeon sleeps on a rooftop ledge in front of a city skyline made of `0`s and `
 
 Everything is rendered procedurally in pure Python. There are no sprites, images, or external libraries. The bird is built from capsules, ellipses, and polygons, rasterised into terminal cells, and painted with 256-color ANSI escape codes.
 
-## Features
+## ✨ Features
 
 - Procedurally drawn pigeon (body, head, beak, eye, legs, layered wing feathers)
 - Full animation cycle: sleeping, waking, wing unfolding, take-off, cruising, flying off-screen
@@ -22,7 +22,7 @@ Everything is rendered procedurally in pure Python. There are no sprites, images
 - Adapts to your terminal size and re-renders if you resize the window
 - Zero dependencies
 
-## Requirements
+## 📋 Requirements
 
 - Python 3.6 or newer
 - A terminal that supports 256-color ANSI escape codes (most modern terminals do)
@@ -30,7 +30,7 @@ Everything is rendered procedurally in pure Python. There are no sprites, images
 
 There is nothing to `pip install`. See [`requirements.txt`](requirements.txt).
 
-## Run
+## 🚀 Run
 
 ```bash
 git clone https://github.com/arminasadeghii/terminal-pigeon.git
@@ -45,7 +45,7 @@ Press `Ctrl+C` to quit.
 - **macOS / Linux:** works in any standard terminal.
 - **Windows:** use Windows Terminal or a recent PowerShell/CMD console. The script calls `os.system("")` to enable ANSI escape processing. Legacy consoles without ANSI support will show garbled output.
 
-## Configuration
+## ⚙️ Configuration
 
 Tweak the constants at the top of `main.py` to change the animation.
 
@@ -65,7 +65,7 @@ Tweak the constants at the top of `main.py` to change the animation.
 
 The animation targets about 20 frames per second (`time.sleep(0.05)` in `main()`).
 
-## How it works
+## 🔧 How it works
 
 1. **Shapes:** `capsule`, `ellipse`, and `polygon` each return a bounding box plus an inside/outside test function and a color.
 2. **Pigeon model:** `pigeon()` assembles those shapes into a bird, and `wing()` builds layered feathers with lag so the wingtips trail the wing root.
@@ -73,7 +73,7 @@ The animation targets about 20 frames per second (`time.sleep(0.05)` in `main()`
 4. **Scene:** `make_scene()` generates the skyline and ledge with a seeded RNG, and `flicker()` toggles random windows.
 5. **Rendering:** `raster()` rasterises the shapes into a character grid, and `render()` composites bird, halo, and city into one ANSI-colored string that is drawn each frame.
 
-## Project structure
+## 📁 Project structure
 
 ```
 .
