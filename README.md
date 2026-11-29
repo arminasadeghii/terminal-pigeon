@@ -1,8 +1,16 @@
-# Terminal Pigeon
+<h1 align="center">Terminal Pigeon</h1>
 
-An animated ASCII/ANSI pigeon that lives in your terminal. It sleeps on a rooftop ledge in front of a city skyline made of `0`s and `1`s, wakes up, unfolds its wings, takes off, and flies away while the skyline scrolls past. Then a new pigeon appears in front of a freshly generated city, and the loop starts again.
+<p align="center">
+  An animated ASCII/ANSI pigeon that lives in your terminal.
+</p>
 
-The whole thing is rendered procedurally with pure Python. There are no sprites, images, or external libraries. The bird is built from capsules, ellipses, and polygons, rasterised into terminal cells, and painted with 256-color ANSI escape codes.
+<p align="center">
+  <img src="assets/demo.gif" alt="Terminal Pigeon demo" width="750">
+</p>
+
+A pigeon sleeps on a rooftop ledge in front of a city skyline made of `0`s and `1`s. It wakes up, unfolds its wings, takes off, and flies away while the skyline scrolls past. Then a new pigeon appears in front of a freshly generated city, and the loop starts again.
+
+Everything is rendered procedurally in pure Python. There are no sprites, images, or external libraries. The bird is built from capsules, ellipses, and polygons, rasterised into terminal cells, and painted with 256-color ANSI escape codes.
 
 ## Features
 
@@ -20,8 +28,17 @@ The whole thing is rendered procedurally with pure Python. There are no sprites,
 - A terminal that supports 256-color ANSI escape codes (most modern terminals do)
 - A terminal window of at least roughly 100x34 for the best result (it scales to smaller sizes)
 
-See [`requirements.txt`](requirements.txt). There is nothing to `pip install`.
+There is nothing to `pip install`. See [`requirements.txt`](requirements.txt).
 
+## Run
+
+```bash
+git clone https://github.com/arminasadeghii/terminal-pigeon.git
+cd terminal-pigeon
+python main.py
+```
+
+Press `Ctrl+C` to quit.
 
 ### Platform notes
 
@@ -60,8 +77,9 @@ The animation targets about 20 frames per second (`time.sleep(0.05)` in `main()`
 
 ```
 .
+├── assets/
+│   └── demo.gif
 ├── main.py
 ├── requirements.txt
 └── README.md
 ```
-
